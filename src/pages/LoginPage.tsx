@@ -9,10 +9,8 @@ export default function LoginPage() {
       className="min-h-screen flex items-center justify-center bg-cover bg-center relative"
       style={{ backgroundImage: `url(${bg})` }}
     >
-      {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/40"></div>
 
-      {/* Login Card */}
       <div
         className="
           relative z-10
@@ -26,14 +24,12 @@ export default function LoginPage() {
           text-white
         "
       >
-        {/* Logo / Icon */}
         <div className="flex justify-center mb-4">
           <div className="w-12 h-12 rounded-xl bg-white/30 flex items-center justify-center">
             🥛
           </div>
         </div>
 
-        {/* Title */}
         <h1 className="text-2xl font-bold text-center">Welcome Back</h1>
         <h2 className="text-3xl font-extrabold text-center mt-1">DairyFlow</h2>
         <p className="text-sm text-white/80 text-center mt-2">
@@ -44,9 +40,7 @@ export default function LoginPage() {
           Sign in to manage milk collection, logistics, and production data
         </p>
 
-        {/* Form */}
         <form className="mt-6 space-y-4">
-          {/* Email */}
           <div>
             <label className="text-sm font-medium">Email</label>
             <input
@@ -66,7 +60,6 @@ export default function LoginPage() {
             />
           </div>
 
-          {/* Password */}
           <div>
             <label className="text-sm font-medium">Password</label>
             <div className="relative mt-1">
@@ -95,7 +88,6 @@ export default function LoginPage() {
             </div>
           </div>
 
-          {/* Remember & Forgot */}
           <div className="flex items-center justify-between text-sm">
             <label className="flex items-center gap-2 text-white/80">
               <input type="checkbox" className="accent-blue-500" />
@@ -106,7 +98,6 @@ export default function LoginPage() {
             </a>
           </div>
 
-          {/* Button */}
           <button
             type="submit"
             className="
@@ -121,7 +112,6 @@ export default function LoginPage() {
           </button>
         </form>
 
-        {/* Footer */}
         <p className="text-xs text-white/60 text-center mt-6">
           © 2026 Milindu Dairy Products
         </p>
